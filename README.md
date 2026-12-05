@@ -53,8 +53,8 @@ Contributed across liboqs, liboqs-rust, and the QR-UOV integration repository, c
 
 **Upstream release qualification and maintainer review:**
 
-- **liboqs PR #2759 — 0.17.0 Full Release:** Conducted downstream Rust compatibility validation on macOS ARM64, covering vendored and dynamically linked system-library configurations.
-- **liboqs-rust PR #318 — Algorithm Family Feature Isolation:** Independently validated six algorithm family mappings against liboqs 0.17.0, including restricted, aggregate, and explicit opt-in configurations.
+- **[liboqs PR #2759 — 0.17.0 Full Release](https://github.com/open-quantum-safe/liboqs/pull/2759)**: Conducted downstream Rust compatibility validation on macOS ARM64, covering vendored and dynamically linked system-library configurations.
+- **[liboqs-rust PR #318 — Algorithm Family Feature Isolation](https://github.com/open-quantum-safe/liboqs-rust/pull/318)**: Independently validated six algorithm family mappings against liboqs 0.17.0, including restricted, aggregate, and explicit opt-in configurations.
 
 **Release validation impact:**
 
