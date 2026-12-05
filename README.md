@@ -51,6 +51,19 @@ Contributed across liboqs, liboqs-rust, and the QR-UOV integration repository, c
 - **liboqs-rust PR #313** — Generate signature algorithm metadata from liboqs
 - **qruov/round3-liboqs PR #1** — Add liboqs integration support for QR-UOV
 
+**Upstream release qualification and maintainer review:**
+
+- **liboqs PR #2759 — 0.17.0 Full Release:** Conducted downstream Rust compatibility validation on macOS ARM64, covering vendored and dynamically linked system-library configurations.
+- **liboqs-rust PR #318 — Algorithm Family Feature Isolation:** Independently validated six algorithm family mappings against liboqs 0.17.0, including restricted, aggregate, and explicit opt-in configurations.
+
+**Release validation impact:**
+
+- **Completed 14,056 successful cumulative test executions across ten passing configurations.
+- **Identified and isolated seven algorithm family feature-control gaps, validating a local FAEST feature mapping that  reduced the restricted native static archive size by 39.76%.
+- **Diagnosed and resolved 30 Classic McEliece test failures arising from upstream default configuration changes.
+- **Verified actual dynamic loading of liboqs 0.17.0 and OpenSSL 3.6.4.
+- **Submitted the downstream release-validation findings directly to the upstream release maintainers.
+
 **Engineering focus:** Post-quantum cryptography, C/Rust interoperability, cryptographic integration, API design, code generation, portability, and cross-platform reliability.
 
 ### NASA SpaceWASM — WebAssembly & Benchmark Reliability
